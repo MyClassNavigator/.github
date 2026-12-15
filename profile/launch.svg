@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="64" viewBox="0 0 340 64" role="img" aria-labelledby="title">
+<title id="title">Launch MyClassNavigator</title>
+<rect x="1" y="1" width="338" height="62" rx="31" fill="#3455AD" stroke="#5976C6" stroke-width="1.5"/>
+<text x="160" y="32" dominant-baseline="central" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600">Launch MyClassNavigator</text>
+<path d="M296 38 L308 26 M298 26 H308 V36" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
