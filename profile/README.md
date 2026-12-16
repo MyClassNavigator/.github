@@ -31,7 +31,7 @@ Clear information. Less searching. No unnecessary clutter. MyClassNavigator is d
 
 ### Navigator Pins
 
-Our signature interaction lets students keep relevant course and professor contexts close while exploring. It brings personality to academic discovery without getting in the way of the information.
+Pin professors while researching courses and compare their available academic information in one place, without repeatedly opening different pages or losing course context. Navigator Pins are our signature differentiator: comparison made simple.
 
 **Useful first. Simple always. Fun where it belongs.**
 
