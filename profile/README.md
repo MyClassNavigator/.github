@@ -4,6 +4,8 @@
 
 # MyClassNavigator
 
+## A reimagined course registration experience, built around how students actually make decisions.
+
 Your academic navigator.
 
 <br>
@@ -22,6 +24,16 @@ Free to explore. No account needed.
 </div>
 
 ---
+
+### Simplicity is our competitive edge.
+
+Clear information. Less searching. No unnecessary clutter. MyClassNavigator is designed to help students find the right fit for their semester, not decide for them.
+
+### Navigator Pins
+
+Our signature interaction lets students keep relevant course and professor contexts close while exploring. It brings personality to academic discovery without getting in the way of the information.
+
+**Useful first. Simple always. Fun where it belongs.**
 
 ### Two perspectives. One informed decision.
 
