@@ -6,6 +6,8 @@
 
 ## A reimagined course registration experience, built around how students actually make decisions.
 
+**Built by Students. Made for Students.**
+
 Your academic navigator.
 
 <br>
@@ -33,7 +35,7 @@ Clear information. Less searching. No unnecessary clutter. MyClassNavigator is d
 
 Pin professors while researching courses and compare their available academic information in one place, without repeatedly opening different pages or losing course context. Navigator Pins are our signature differentiator: comparison made simple.
 
-**Useful first. Simple always. Fun where it belongs.**
+We know the frustration of course registration because we experience it ourselves. MyClassNavigator is shaped by student feedback and built around the decisions students face every semester.
 
 ### Two perspectives. One informed decision.
 
