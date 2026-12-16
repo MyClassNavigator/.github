@@ -35,8 +35,6 @@ Clear information. Less searching. No unnecessary clutter. MyClassNavigator is d
 
 Pin professors while researching courses and compare their available academic information in one place, without repeatedly opening different pages or losing course context. Navigator Pins are our signature differentiator: comparison made simple.
 
-We know the frustration of course registration because we experience it ourselves. MyClassNavigator is shaped by student feedback and built around the decisions students face every semester.
-
 ### Two perspectives. One informed decision.
 
 Find the classes and professors that fit the way you learn.
